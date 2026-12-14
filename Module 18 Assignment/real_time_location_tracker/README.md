@@ -4,7 +4,7 @@ Real-time location tracking app using Google Maps and Geolocator.
 
 ## Screenshot
 
-<img src="screenshots/location_tracker.png" alt="Real-Time Location Tracker" width="300">
+<img src="screenshots/location_tracker.png" alt="Real-Time Location Tracker" width="250">
 
 ## Google Maps setup
 
